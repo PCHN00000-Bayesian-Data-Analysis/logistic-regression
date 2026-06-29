@@ -1,2 +1,1 @@
-# logistic-regression
-Bayesian Logistic Regression
+# Bayesian Logistic Regression
